@@ -2,7 +2,7 @@ PineTime Hypnos is a work-in-progress, fully [free](https://www.gnu.org/philosop
 
 This documentation is made available under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
 
-* [About PineTime Hypnos](hypnos-overview)
-* [Project and community](hypnos-project-and-community)
-* [Setup guide](hypnos-setup-guide)
-* [Technical documentation](hypnos-technical-documentation)
+* [About PineTime Hypnos](Hypnos-overview)
+* [Project and community](Project-and-community)
+* [Setup guide](Setup-guide)
+* [Technical documentation](Technical-documentation)
