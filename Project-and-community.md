@@ -6,7 +6,7 @@ PineTime Hypnos was created by Albin Söderqvist in the spring of 2020 during an
 
 The PineTime Hypnos application (in the `hypnos/` directory) is (mostly) under the Mozilla Public License 2.0. Zephyr RTOS itself, along with out-of-tree drivers, devicetree files and build scripts are under Apache 2.0. A few application files copied from the PineTime Hermes project are also under this license. Certain libraries are under MIT/Expat, 3-clause BSD or similar permissive licenses. Look for SPDX lines and check the source tree history to be sure.
 
-The project's documentation -- currently this wiki and and the README -- are under the CC BY-SA 4.0 or any later version.
+The project's documentation -- currently this wiki and and the README -- are under the CC BY-SA 4.0.
 
 All the source code is compatible with the GNU LGPL, GPL and AGPL version 3 or any later version.
 
