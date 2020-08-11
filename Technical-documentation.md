@@ -2,6 +2,11 @@
 
 ## CST816S touch controller
 
+### Datasheet
+
+Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them (asking information on the CST816S to develop FOSS) and received these documents :
+(WIKI)[https://wiki.pine64.org/images/2/2f/CST816S.zip]
+
 ### Register description
 
 | Name | Address | description |
