@@ -7,7 +7,7 @@
 | Name | Address | description |
 |------|---------|-------------|
 | CST816S_REG_DATA | 0x00 | |
-| CST816S_REG_GESTURE_ID | 0x01	| See (CST816S_GESTURE_XXX definitions)[#gesture-description]. 8-bit value. |
+| CST816S_REG_GESTURE_ID | 0x01	| See (CST816S_GESTURE_XXX definitions)[###gesture-description]. 8-bit value. |
 | CST816S_REG_FINGER_NUM | 0x02 | Number of fingers. 8-bit value. |
 | CST816S_REG_XPOS_H     | 0x03 | X coordinate 4 digits high X (Bit 3-0 : Xpos[11:8]) |
 | CST816S_REG_XPOS_L     | 0x04 | X coordinate 8 bits lower (Xpos[7:0]) |
