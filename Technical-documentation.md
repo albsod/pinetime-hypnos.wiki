@@ -1,3 +1,9 @@
+# Current consumption
+
+| Sleep  | Screen on           |
+|--------|---------------------|
+| 1.07mA | between 12 and 15mA |
+
 # Hardware and drivers
 
 ## CST816S touch controller
