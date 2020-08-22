@@ -67,17 +67,23 @@ Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them 
 
 ### Motion Enable Register
 
-| CST816S_MOTION_EN_CON_LR   (1<<2) | Continuous left/right sliding action is possible
-| CST816S_MOTION_EN_CON_UR   (1<<1) | Enables a continuous up and down sliding motion
-| CST816S_MOTION_EN_DCLICK   (1<<0) | Enabling double-click action
+| Motion                   | Value  | Description                                      |
+|--------------------------|--------|--------------------------------------------------|
+| CST816S_MOTION_EN_CON_LR | (1<<2) | Continuous left/right sliding action is possible |
+| CST816S_MOTION_EN_CON_UR | (1<<1) | Enables a continuous up and down sliding motion  |
+| CST816S_MOTION_EN_DCLICK | (1<<0) | Enabling double-click action                     |
 
 ### Interrupt Enable Register
 
-| CST816S_IRQ_EN_TEST        (1<<7) | Interrupt pin test, enable and then automatically periodically emit low pulses.
-| CST816S_IRQ_EN_TOUCH       (1<<6) | When a touch is detected, a low pulse is emitted periodically.
-| CST816S_IRQ_EN_CHANGE      (1<<5) | A low pulse is emitted when a change in touch condition is detected.
-| CST816S_IRQ_EN_MOTION      (1<<4) | When a gesture is detected, a low pulse is emitted.
-| CST816S_IRQ_ONCE_WLP       (1<<0) | Press and hold gesture and only one low pulse signal is emitted.
+Touch and motions are mutually exclusive. En Touch is enable, Motion will be disabled in this register.
+
+| IRQ                     | Value  | Description                     |
+|-------------------------|--------|------------------|
+| CST816S_IRQ_EN_TEST     | (1<<7) | Interrupt pin test, enable and then automatically periodically emit low pulses.
+| CST816S_IRQ_EN_TOUCH    | (1<<6) | Enables touch event. When a touch is detected, a low pulse is emitted periodically.
+| CST816S_IRQ_EN_CHANGE   | (1<<5) | A low pulse is emitted when a change in touch condition is detected.
+| CST816S_IRQ_EN_MOTION   | (1<<4) | When a gesture is detected, a low pulse is emitted.
+| CST816S_IRQ_ONCE_WLP    | (1<<0) | Press and hold gesture and only one low pulse signal is emitted.
 
 ### IO Control Register
 
