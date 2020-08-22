@@ -93,6 +93,7 @@ Touch and motions are mutually exclusive. En Touch is enable, Motion will be dis
 ### IO Control Register
 
 | IOCTL                  | Value  | Description |
+|------------------------|--------|-------------|
 | CST816S_IOCTL_SOFT_RTS | (1<<2) | The main control can achieve the soft reset function of touch by pulling down the IRQ pin. 0: Disables soft reset. 1: Enables soft reset. |
 | CST816S_IOCTL_IIC_OD   | (1<<1) | IIC pin drive mode, default is resistor pull-up. 0: resistive pull-up  1:OD |
 | CST816S_IOCTL_EN_1V8	 | (1<<0) | IIC and IRQ pin level selection, default is VDD level. 0:VDD  1:1.8V |
