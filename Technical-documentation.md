@@ -11,7 +11,7 @@
 ### Datasheet
 
 Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them (asking information on the CST816S to develop FOSS) and received these documents :
-(WIKI)[https://wiki.pine64.org/images/2/2f/CST816S.zip]
+[WIKI](https://wiki.pine64.org/images/2/2f/CST816S.zip)
 
 ### Register description
 
@@ -32,7 +32,7 @@ Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them 
 | CST816S_REG_CHIP_ID    | 0xA7 | Chip model |
 | CST816S_REG_PROJ_ID            | 0xA8 | Project number |
 | CST816S_REG_FW_VERSION         | 0xA9 | Firmware Version. 8-bit value. |
-| CST816S_REG_MOTION_MASK        | 0xEC | See (CST816S_MOTION_EN_XXX)[#Motion-Enable-Register] definitions. |
+| CST816S_REG_MOTION_MASK        | 0xEC | See [CST816S_MOTION_EN_XXX](#motion-enable-register) definitions. |
 | CST816S_REG_IRQ_PULSE_WIDTH    | 0xED | Interrupt low pulse output width. Unit: 0.1ms, Optional value: 1~200. Default value: 10. 8-bit value. |
 | CST816S_REG_NOR_SCAN_PER       | 0xEE | Normal fast detection cycle. This value affects LpAutoWakeTime and AutoSleepTime. in units of 10ms. Selectable value: 1~30. default value is 1. 8-bit value. |
 | CST816S_REG_MOTION_S1_ANGLE    | 0xEF | Gesture detection sliding partition angle control. angle=tan(c)*10 c is the angle based on the positive direction of the x-axis. 8-bit value |
@@ -46,10 +46,10 @@ Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them 
 | CST816S_REG_LP_SCAN_FREQ       | 0xF7 | Low power consumption scanning frequency. Smaller is more sensitive. Selectable value:1~255. default value is 7. |
 | CST816S_REG_LP_SCAN_I_DAC      | 0xF8  | Low-power scanning current. The smaller the current, the more sensitive it is. Selectable value:1~255. 8-bit value. |
 | CST816S_REG_AUTOSLEEP_TIME     | 0xF9 | When there is no touch within x seconds, it automatically enters the low-power mode. The unit is in sec and the default value is 2sec. 8-bit value. |
-| CST816S_REG_IRQ_CTL            | 0xFA | See (CST816S_IRQ_XXX)[#Interrupt-Enable-Register] definitions  |
+| CST816S_REG_IRQ_CTL            | 0xFA | See [CST816S_IRQ_XXX](#Interrupt-Enable-Register) definitions  |
 | CST816S_REG_DEBOUNCE_TIME      | 0xFB  | When there is a touch but no valid gesture within x seconds, the function is automatically reset. The unit is sec. This function is not enabled when it is 0. The default is 5s. 8-bit value. |
 | CST816S_REG_LONG_PRESS_TIME    | 0xFC | Press and hold x seconds to reset automatically. The unit in sec. This function is not enabled when it is 0. The default is 10s. 8-bit value. |
-| CST816S_REG_IOCTL              | 0xFD | See (CST816S_IOCTL_XXX)[#IO-Control-Register] definitions |
+| CST816S_REG_IOCTL              | 0xFD | See [CST816S_IOCTL_XXX](#IO-Control-Register) definitions |
 | CST816S_REG_DIS_AUTO_SLEEP     | 0xFE | Default 0 = enable auto sleep, other than 0 mean disable the feature. 8-bit value. |
 
 ### Gesture description
