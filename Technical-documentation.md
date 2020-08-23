@@ -10,8 +10,7 @@
 
 ### Datasheet
 
-Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them (asking information on the CST816S to develop FOSS) and received these documents :
-[WIKI](https://wiki.pine64.org/images/2/2f/CST816S.zip)
+Someone from the PineTime community e-mailed thynitron.com.cn asking for information about the CST816S for FOSS development and received [some documents](https://wiki.pine64.org/images/2/2f/CST816S.zip). The tables below were made after reading those.
 
 ### Register description
 
@@ -41,16 +40,16 @@ Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them 
 | CST816S_REG_LP_SCAN_RAW2H      | 0xF2 | Low power consumption scans the high 8 bits of the reference value of channel 1. (Seems like  bad copy paste in the chinese datasheet, chanel 2 ? I don't understand what is this...) |
 | CST816S_REG_LP_SCAN_RAW2L      | 0xF3 | Low power consumption scan 8 bits lower than the reference value of channel 1. (Seems like  bad copy paste in the chinese datasheet, chanel 2 ? I don't understand what is this...) |
 | CST816S_REG_LP_AUTO_WAKEUP_TIME | 0xF4 | Auto recalibration period when the power consumption is low. Unit: 1 minute, selectable value: 1~5. default value is 5. 8-bit value. |
-| CST816S_REG_LP_SCAN_TH         | 0xF5 | Low-power scan wake-up threshold. The smaller the smaller the more sensitive. Selectable value:1~255. default value is 48. |
+| CST816S_REG_LP_SCAN_TH         | 0xF5 | Low-power scan wake-up threshold. The smaller the smaller the more sensitive. Selectable value: 1~255. Default value is 48. |
 | CST816S_REG_LP_SCAN_WIN        | 0xF6 | Low-power scanning range. The larger the range, the more sensitive it is and the higher the power consumption. Selectable values: 0, 1, 2, 3. Default value is 3. 8-bit value. |
-| CST816S_REG_LP_SCAN_FREQ       | 0xF7 | Low power consumption scanning frequency. Smaller is more sensitive. Selectable value:1~255. default value is 7. |
-| CST816S_REG_LP_SCAN_I_DAC      | 0xF8  | Low-power scanning current. The smaller the current, the more sensitive it is. Selectable value:1~255. 8-bit value. |
-| CST816S_REG_AUTOSLEEP_TIME     | 0xF9 | When there is no touch within x seconds, it automatically enters the low-power mode. The unit is in sec and the default value is 2sec. 8-bit value. |
+| CST816S_REG_LP_SCAN_FREQ       | 0xF7 | Low power consumption scanning frequency. Smaller is more sensitive. Selectable value: 1~255. Default value is 7. |
+| CST816S_REG_LP_SCAN_I_DAC      | 0xF8  | Low-power scanning current. The smaller the current, the more sensitive it is. Selectable value: 1~255. 8-bit value. |
+| CST816S_REG_AUTOSLEEP_TIME     | 0xF9 | When there is no touch within x seconds, it automatically enters the low-power mode. The unit is in sec and the default value is 2. 8-bit value. |
 | CST816S_REG_IRQ_CTL            | 0xFA | See [CST816S_IRQ_XXX](#Interrupt-Enable-Register) definitions  |
 | CST816S_REG_DEBOUNCE_TIME      | 0xFB  | When there is a touch but no valid gesture within x seconds, the function is automatically reset. The unit is sec. This function is not enabled when it is 0. The default is 5s. 8-bit value. |
-| CST816S_REG_LONG_PRESS_TIME    | 0xFC | Press and hold x seconds to reset automatically. The unit in sec. This function is not enabled when it is 0. The default is 10s. 8-bit value. |
+| CST816S_REG_LONG_PRESS_TIME    | 0xFC | Press and hold x seconds to reset automatically. The unit is sec. This function is not enabled when it is 0. The default is 10s. 8-bit value. |
 | CST816S_REG_IOCTL              | 0xFD | See [CST816S_IOCTL_XXX](#IO-Control-Register) definitions |
-| CST816S_REG_DIS_AUTO_SLEEP     | 0xFE | Default 0 = enable auto sleep, other than 0 mean disable the feature. 8-bit value. |
+| CST816S_REG_DIS_AUTO_SLEEP     | 0xFE | Default 0 = enable auto sleep. Any other means disable the feature. 8-bit value. |
 
 ### Gesture description
 
@@ -61,22 +60,22 @@ Coming from thynitron.com.cn, Someone from the PineTime community e-mailed them 
 | CST816S_GESTURE_SLIDE_DOWN  | (0x02) | Slide down gesture detected.           |
 | CST816S_GESTURE_SLIDE_LEFT  | (0x03) | Slide left gesture detected.           |
 | CST816S_GESTURE_SLIDE_RIGHT | (0x04) | Slide right gesture detected.          |
-| CST816S_GESTURE_CLICK       | (0x05) | click(touch& release) gesture detected.|
-| CST816S_GESTURE_DOUBLE_CLICK| (0x0B) | double click gesture detected.         |
-| CST816S_GESTURE_LONG_PRESS  | (0x0C) | long press gesture detected.           |
+| CST816S_GESTURE_CLICK       | (0x05) | Click (touch and release) gesture detected.|
+| CST816S_GESTURE_DOUBLE_CLICK| (0x0B) | Double click gesture detected.         |
+| CST816S_GESTURE_LONG_PRESS  | (0x0C) | Long press gesture detected.           |
 
 ### Motion Enable Register
 
-Continuous sliding means here that interrupt will be triggered not once the slide motion is over but all along the sliding. 
-This means for a single sliding gesture several interrupt will be generated. 
+Continuous sliding here means that interrupt will be triggered not once the slide motion is over but all along the sliding. 
+So for a single sliding gesture several interrupts will be generated. 
 
-This option could be used to enable a precise scrolling operations for example. (As an idea)
+This option could be used for precise scrolling operations for example (just an idea).
 
 | Motion                   | Value  | Description                                      |
 |--------------------------|--------|--------------------------------------------------|
 | CST816S_MOTION_EN_CON_LR | (1<<2) | Continuous left/right sliding action is possible |
 | CST816S_MOTION_EN_CON_UR | (1<<1) | Enables a continuous up and down sliding motion  |
-| CST816S_MOTION_EN_DCLICK | (1<<0) | Enabling double-click action                     |
+| CST816S_MOTION_EN_DCLICK | (1<<0) | Enables double-click action                     |
 
 ### Interrupt Enable Register
 
@@ -95,6 +94,6 @@ Touch and motions are mutually exclusive. En Touch is enable, Motion will be dis
 | IOCTL                  | Value  | Description |
 |------------------------|--------|-------------|
 | CST816S_IOCTL_SOFT_RTS | (1<<2) | The main control can achieve the soft reset function of touch by pulling down the IRQ pin. 0: Disables soft reset. 1: Enables soft reset. |
-| CST816S_IOCTL_IIC_OD   | (1<<1) | IIC pin drive mode, default is resistor pull-up. 0: resistive pull-up  1:OD |
-| CST816S_IOCTL_EN_1V8	 | (1<<0) | IIC and IRQ pin level selection, default is VDD level. 0:VDD  1:1.8V |
+| CST816S_IOCTL_IIC_OD   | (1<<1) | IIC pin drive mode. Default is resistor pull-up. 0: resistive pull-up  1:OD |
+| CST816S_IOCTL_EN_1V8	 | (1<<0) | IIC and IRQ pin level selection. Default is VDD level. 0:VDD  1:1.8V |
 
