@@ -1,6 +1,6 @@
 ## Origin
 
-The Hypnos project was created by Albin Söderqvist with the help of Lukas Berglund in the spring of 2020 during an internship at Endian Technologies. It began as a fork of najnesnaj's [firmware toolkit](https://github.com/najnesnaj/pinetime-zephyr) with the intention of making a better foundation for a Zephyr-based firmware for the PineTime smartwatch. 
+The Hypnos project was created by Albin Söderqvist, with the help of Lukas Berglund, in the spring of 2020 during an internship at Endian Technologies. It began as a fork of najnesnaj's [firmware toolkit](https://github.com/najnesnaj/pinetime-zephyr) with the intention of making a better foundation for a Zephyr-based firmware for the PineTime smartwatch. 
 
 ## Licensing
 
