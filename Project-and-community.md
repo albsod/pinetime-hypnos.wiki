@@ -1,16 +1,18 @@
 ## Origin
 
-PineTime Hypnos was created by Albin Söderqvist in the spring of 2020 during an internship at Endian Technologies. It started as a fork of najnesnaj's [firmware toolkit](https://github.com/najnesnaj/pinetime-zephyr) with the intention of making a better foundation for a Zephyr-based firmware for the PineTime smartwatch.
+The Hypnos project was created by Albin Söderqvist with the help of Lukas Berglund in the spring of 2020 during an internship at Endian Technologies. It began as a fork of najnesnaj's [firmware toolkit](https://github.com/najnesnaj/pinetime-zephyr) with the intention of making a better foundation for a Zephyr-based firmware for the PineTime smartwatch. 
 
 ## Licensing
 
-All source code in this repository may be redistributed under the Apache 2.0 license, unless explicitly stated otherwise. Certain dependencies are under the MIT/X11, 3-clause BSD or similar permissive licenses.
+The source code in this repository may be used under the Apache License 2.0 (the same as the Zephyr project), unless explicitly stated otherwise. Certain dependencies are under the MIT/X11, 3-clause BSD or similar permissive licenses.
 
 The project's documentation -- currently this wiki and and the README -- are under the CC BY-SA 4.0 license.
 
+Blobs do not belong to this project and we recommend using free (as in freedom) debug and programming tools.
+
 ## How to contribute
 
-Feel free to create a pull request! By doing so you agree to release your contribution under the Apache 2.0 license. If you submit a new file, then you should add copyright and SPDX lines at the top of the file like this:
+Feel free to make a pull request! By doing so you agree to release your contribution under the Apache License 2.0 (or the same permissive license, e.g. MIT, if used by the file that you edit). If you submit a new file, then you should add copyright and SPDX lines at the top of the file like this:
 ```
 /*
  * Copyright (c) 2020 Your name
