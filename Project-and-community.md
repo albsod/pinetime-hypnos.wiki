@@ -1,10 +1,20 @@
 ## Origin
 
-The Hypnos project was created by Albin Söderqvist, with the help of Lukas Berglund, in the spring of 2020 during an internship at Endian Technologies. It began as a fork of najnesnaj's [firmware toolkit](https://github.com/najnesnaj/pinetime-zephyr) with the intention of making a better foundation for a Zephyr-based firmware for the PineTime smartwatch. 
+The Hypnos project was started by Albin Söderqvist, with the help of Lukas Berglund, in the spring of 2020 during an internship at Endian Technologies. It began as a fork of najnesnaj's [firmware toolkit](https://github.com/najnesnaj/pinetime-zephyr) with the intention of creating a better foundation for a Zephyr-based firmware for the PineTime smartwatch. 
+
+## Aim
+
+The Hypnos project aims to 
+
+1. produce a functional, user-friendly, energy efficient firmware for the PineTime smartwatch
+2. distribute all the software, fonts, graphics and documentation under free licenses
+3. work closely with the PineTime community and its myriad of development efforts
+4. do things the "Zephyr way" and to upstream any improvements
+5. keep the code base clean and the build process free of warnings.
 
 ## Licensing
 
-The source code in this repository may be used under the Apache License 2.0 (the same as the Zephyr project), unless explicitly stated otherwise. Certain dependencies are under the MIT/X11, 3-clause BSD or similar permissive licenses.
+The source code in this repository is under the Apache License 2.0 (the same as the Zephyr project), unless explicitly stated otherwise. Certain dependencies are under the MIT/X11, 3-clause BSD or similar permissive licenses.
 
 The project's documentation -- currently this wiki and and the README -- are under the CC BY-SA 4.0 license.
 
