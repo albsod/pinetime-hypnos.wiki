@@ -7,9 +7,9 @@ The Hypnos project was started by Albin Söderqvist, with the help of Lukas Berg
 The Hypnos project aims to 
 
 1. produce a functional, user-friendly, energy efficient firmware for the PineTime smartwatch
-2. distribute all the software, fonts, graphics and documentation under free licenses
-3. work closely with the PineTime community and its myriad of development efforts
-4. do things the "Zephyr way" and to upstream any improvements
+2. distribute all the software, fonts, graphics and documentation under [free](https://www.gnu.org/philosophy/free-sw.en.html) licenses
+3. work closely with the PineTime community and its myriad of [development efforts](https://wiki.pine64.org/index.php/PineTime#Development_efforts)
+4. do things the "[Zephyr](https://docs.zephyrproject.org/latest/) way" and to upstream any improvements
 5. keep the code base clean and the build process free of warnings.
 
 ## Licensing
