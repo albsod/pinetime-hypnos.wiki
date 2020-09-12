@@ -14,15 +14,15 @@ The Hypnos project aims to
 
 ## Licensing
 
-The source code in this repository is under the Apache License 2.0 (the same as the Zephyr project), unless explicitly stated otherwise. Certain dependencies are under the MIT/X11, 3-clause BSD or similar permissive licenses.
+The software in this repository is under the Apache License 2.0 (the same as the Zephyr project), unless explicitly stated otherwise. Certain dependencies are under the MIT/X11, 3-clause BSD or similar permissive licenses.
 
-The project's documentation -- currently this wiki and and the README -- are under the CC BY-SA 4.0 license.
+The project's documentation -- this wiki and the README -- are under the CC BY-SA 4.0 license.
 
 Blobs do not belong to this project and we recommend using free (as in freedom) debug and programming tools.
 
 ## How to contribute
 
-Feel free to make a pull request! By doing so you agree to release your contribution under the Apache License 2.0 (or the same permissive license, e.g. MIT, if used by the file that you edit). If you submit a new file, then you should add copyright and SPDX lines at the top of the file like this:
+Feel free to make a pull request! By doing so you agree to release your contribution under the Apache License 2.0 (or the same license used by the file that you edit). If you submit a new file, then you should add copyright and SPDX lines at the top of the file like this:
 ```
 /*
  * Copyright (c) 2020 Your name
@@ -30,6 +30,6 @@ Feel free to make a pull request! By doing so you agree to release your contribu
  * SPDX-License-Identifier: Apache-2.0
  */
 ```
-If you make any substantial changes to existing source files, then you should also add yourself as co-author in the form of a copyright line. 
+If you make any substantial changes to existing source files, then you should also add yourself as co-author in the form of a copyright line.
 
-Please follow the [coding style](https://docs.zephyrproject.org/latest/contribute/index.html#coding-style) of the Zephyr Project. If you use Emacs, then you can add this to your configuration: `(setq c-default-style "linux")`.
+Please follow the [coding style](https://docs.zephyrproject.org/latest/contribute/index.html#coding-style) of the Zephyr project. If you use Emacs, then you can add this to your configuration: `(setq c-default-style "linux")`.
